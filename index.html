@@ -152,12 +152,12 @@ function upd(){const max=m.scrollHeight-m.clientHeight;$("#bar").style.width=(ma
 let c=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<m.getBoundingClientRect().top+160)c=i});
 links.forEach((a,i)=>a.classList.toggle("on",i===c))}
 m.addEventListener("scroll",upd,{passive:true});upd();m.focus({preventScroll:true});
-</script><a class="cta" href="#dang-ky">ĐĂNG KÝ THỰC TẬP</a>
+</script><a class="cta" href="dangky.html">ĐĂNG KÝ THỰC TẬP</a>
 <dialog><p>Biểu mẫu đăng ký thực tập đang được cập nhật.</p><form method="dialog"><button>Đóng</button></form></dialog>
 <script>
-const FORM_URL=""; // Dán link biểu mẫu đăng ký vào đây
+const FORM_URL="dangky.html"; // Dán link biểu mẫu đăng ký vào đây
 const cta=document.querySelector(".cta"),hd=document.querySelector("header");
-if(FORM_URL){cta.href=FORM_URL;cta.target="_blank";cta.rel="noopener"}
+if(FORM_URL){cta.href=FORM_URL;}
 else cta.addEventListener("click",e=>{e.preventDefault();document.querySelector("dialog").showModal()});
 const mm=document.querySelector("main");
 mm.addEventListener("scroll",()=>{if(mm.scrollTop>120)hd.classList.add("mini");else if(mm.scrollTop<5)hd.classList.remove("mini")},{passive:true});

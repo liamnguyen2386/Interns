@@ -56,7 +56,7 @@ button:disabled{opacity:.5}#msg{color:#ff9ad5;font-weight:650}.hp{position:absol
 <datalist id="ds-truong"><option>Đại học Bách khoa Hà Nội</option><option>Đại học Công nghiệp Hà Nội</option><option>Đại học Sư phạm Kỹ thuật Hưng Yên</option><option>Đại học Công nghệ Đông Á</option><option>Cao đẳng Công nghiệp Bắc Ninh</option><option>Cao đẳng Cơ điện Hà Nội</option></datalist>
 <datalist id="ds-nganh"><option>Cơ khí</option><option>Cơ điện tử</option><option>Điện – Điện tử</option><option>Tự động hóa</option><option>Quản lý công nghiệp</option><option>Quản lý chất lượng</option><option>Công nghệ thông tin</option></datalist></div></main>
 <script>
-const SCRIPT_URL=""; // Dán URL Web App của Google Apps Script (kết thúc bằng /exec)
+const SCRIPT_URL="https://script.google.com/macros/s/AKfycbwy9vTPRg2pMSyMQ5hQZaRH8njodoDbAsVidf1-D_iBlirv1wVADbZtIYH1-ViBPAkL/exec"; // Dán URL Web App của Google Apps Script (kết thúc bằng /exec)
 const f=document.getElementById("f"),msg=document.getElementById("msg"),L=document.getElementById("langs"),blank=L.firstElementChild.cloneNode(true);
 
 const T={"Tiếng Anh": {"CEFR": ["A1", "A2", "B1", "B2", "C1", "C2"], "IELTS": ["0 – 2.5", "3.0 – 4.0", "4.0 – 5.0", "5.5 – 6.5", "6.5 – 8.0", "8.5 – 9.0"], "TOEFL iBT": ["0 – 31", "32 – 45", "46 – 59", "60 – 78", "79 – 95", "94 – 120"], "TOEIC": ["0 – 400", "405 – 600", "550 – 785", "705 – 780", "785 – 940", "905 – 990"]}, "Tiếng Trung": {"CEFR": ["A1", "A2", "B1", "B2", "C1", "C2"], "HSK": ["HSK 1", "HSK 2", "HSK 3", "HSK 4", "HSK 5", "HSK 6"], "TOCFL (Đài Loan)": ["Band A - Cấp 1", "Band A - Cấp 2", "Band B - Cấp 3", "Band B - Cấp 4", "Band C - Cấp 5", "Band C - Cấp 6"]}};

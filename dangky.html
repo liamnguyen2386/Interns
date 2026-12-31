@@ -1,34 +1,12 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Đăng ký thực tập – Cooler Master Vietnam</title>
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,300..800&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}:root{color-scheme:dark}
-html,body{height:100%;overflow:hidden}
-body{display:flex;flex-direction:column;background:#000 url(bg.jpg) right bottom/cover;color:#e9e6f0;font:16px/1.6 "Google Sans Flex",system-ui,sans-serif}
-header{text-align:center;padding:12px;background:rgba(0,0,0,.45);border-bottom:1px solid rgba(255,255,255,.14);position:relative}
-header img{width:110px}header div{font-weight:750;font-size:clamp(12px,1.6vw,18px)}
-header a{color:#c9c3da;font-size:14px}
-main{flex:1;min-height:0;overflow-y:auto;padding:28px 16px 60px}
-.c{max-width:820px;margin:0 auto}h1{font-size:clamp(28px,5vw,44px);line-height:1.2}p{margin:10px 0}.s{color:#c9c3da;font-size:14px}
-fieldset{border:1px solid rgba(160,140,255,.3);background:rgba(14,10,28,.82);border-radius:10px;padding:18px;margin-top:20px;min-width:0}
-legend{font-weight:750;font-size:18px;padding:0 8px;text-transform:uppercase}
-.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.w{grid-column:1/-1}
-input,select{width:100%;min-width:0;margin-top:4px;padding:11px;font:inherit;color:#fff;background:#120d22;border:1px solid #4d3d7a;border-radius:6px}
-:focus-visible{outline:2px solid #e23cae}
-.o{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border:1px solid #342a55;border-radius:6px}
-.o input{width:18px;height:18px;margin:3px 0 0;flex:none;accent-color:#c9208f}
-.lg{display:flex;gap:8px;margin-bottom:8px}
-button{font:inherit;cursor:pointer;color:#fff;background:transparent;border:1px solid #6b4a9a;border-radius:6px;padding:6px 14px}
-.send{width:100%;margin-top:12px;padding:15px;border:0;border-radius:999px;font-weight:750;background:linear-gradient(90deg,#c9208f,#4b2ee6)}
-button:disabled{opacity:.5}#msg{color:#ff9ad5;font-weight:650}.hp{position:absolute;left:-9999px}
-@media(max-width:600px){.g{grid-template-columns:1fr}header img{width:80px}}
-.lg{flex-wrap:wrap}.lg>*{flex:1 1 150px;width:auto}[hidden]{display:none!important}details{margin-top:12px}.tb{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid #342a55;padding:6px;text-align:left}
-</style></head><body>
-<header><img src="logo.png" alt="Cooler Master"><div>CÔNG TY TNHH SẢN XUẤT COOLER MASTER VIETNAM</div><a href="index.html">Về trang giới thiệu</a></header>
-<main><div class="c"><h1>Đăng ký thực tập</h1>
-<p>Cơ hội học hỏi – Trải nghiệm môi trường làm việc chuyên nghiệp – Phát triển sự nghiệp cùng Cooler Master.</p>
-<p class="s">Thông tin đăng ký · Bước 1/1 · 4 nhóm thông tin</p>
-<form id="f">
+﻿<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>Đăng ký thực tập – Công ty TNHH Sản xuất Cooler Master (Vietnam)</title></head><body class="apply"><div class="cover"><header>
+<a href="index.html" class="brand"><img width="64" src="logo.png" alt="Cooler Master">Make It Yours.</a>
+<a href="index.html">← Trang giới thiệu</a></header></div><main class="c"><h1>Đăng ký thực tập</h1><p>Công ty TNHH Sản xuất Cooler Master (Vietnam)</p><p>Vui lòng điền các mục có dấu *.</p><p id="notice" hidden>Biểu mẫu chưa mở nhận hồ sơ. Bạn có thể xem trước các câu hỏi.</p>
+<form id="f" method="post">
 <fieldset><legend>01. Thông tin cá nhân</legend><div class="g">
 <label class="">Họ và tên *<input name="hoTen" type="text" placeholder="Nguyễn Văn A" required autocomplete="name"></label>
 <label class="">Ngày sinh *<input name="ngaySinh" type="date" placeholder="" required ></label>
@@ -48,15 +26,16 @@ button:disabled{opacity:.5}#msg{color:#ff9ad5;font-weight:650}.hp{position:absol
 <p>Nguyện vọng sau khi thực tập *</p><div class="g"><label class="o"><input type="radio" name="nguyenVong" value="Mong muốn được tuyển dụng chính thức" required><span>Mong muốn được tuyển dụng chính thức</span></label><label class="o"><input type="radio" name="nguyenVong" value="Tiếp tục học tập sau thực tập" required><span>Tiếp tục học tập sau thực tập</span></label><label class="o"><input type="radio" name="nguyenVong" value="Chưa có kế hoạch cụ thể" required><span>Chưa có kế hoạch cụ thể</span></label><label class="o"><input type="radio" name="nguyenVong" value="Khác" required><span>Khác</span></label></div>
 <input name="khac" aria-label="Nguyện vọng khác" placeholder="Nhập nguyện vọng khác" hidden></fieldset>
 <fieldset><legend>04. Xác nhận đăng ký</legend>
-<p>Tôi xác nhận thông tin cung cấp là chính xác và đồng ý để Công ty xử lý dữ liệu cá nhân phục vụ mục đích tuyển chọn, tiếp nhận và quản lý sinh viên thực tập theo thông báo bảo vệ dữ liệu cá nhân của Công ty.</p>
+<p>Tôi xác nhận thông tin cung cấp là chính xác và đồng ý để Công ty TNHH Sản xuất Cooler Master (Vietnam) xử lý dữ liệu cá nhân phục vụ mục đích tuyển chọn, tiếp nhận và quản lý sinh viên thực tập theo thông báo bảo vệ dữ liệu cá nhân của Công ty.</p>
 <label class="o"><input type="checkbox" name="dongY" required><span>Tôi đồng ý với nội dung trên. *</span></label></fieldset>
 <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <p id="msg" role="alert"></p>
-<button class="send">GỬI ĐĂNG KÝ THỰC TẬP</button></form>
+<button class="send" disabled>Gửi đăng ký ↗</button></form>
 <datalist id="ds-truong"><option>Đại học Bách khoa Hà Nội</option><option>Đại học Công nghiệp Hà Nội</option><option>Đại học Sư phạm Kỹ thuật Hưng Yên</option><option>Đại học Công nghệ Đông Á</option><option>Cao đẳng Công nghiệp Bắc Ninh</option><option>Cao đẳng Cơ điện Hà Nội</option></datalist>
 <datalist id="ds-nganh"><option>Cơ khí</option><option>Cơ điện tử</option><option>Điện – Điện tử</option><option>Tự động hóa</option><option>Quản lý công nghiệp</option><option>Quản lý chất lượng</option><option>Công nghệ thông tin</option></datalist></div></main>
 <script>
 const SCRIPT_URL="https://script.google.com/macros/s/AKfycbwy9vTPRg2pMSyMQ5hQZaRH8njodoDbAsVidf1-D_iBlirv1wVADbZtIYH1-ViBPAkL/exec"; // Dán URL Web App của Google Apps Script (kết thúc bằng /exec)
+
 const f=document.getElementById("f"),msg=document.getElementById("msg"),L=document.getElementById("langs"),blank=L.firstElementChild.cloneNode(true);
 
 const T={"Tiếng Anh": {"CEFR": ["A1", "A2", "B1", "B2", "C1", "C2"], "IELTS": ["0 – 2.5", "3.0 – 4.0", "4.0 – 5.0", "5.5 – 6.5", "6.5 – 8.0", "8.5 – 9.0"], "TOEFL iBT": ["0 – 31", "32 – 45", "46 – 59", "60 – 78", "79 – 95", "94 – 120"], "TOEIC": ["0 – 400", "405 – 600", "550 – 785", "705 – 780", "785 – 940", "905 – 990"]}, "Tiếng Trung": {"CEFR": ["A1", "A2", "B1", "B2", "C1", "C2"], "HSK": ["HSK 1", "HSK 2", "HSK 3", "HSK 4", "HSK 5", "HSK 6"], "TOCFL (Đài Loan)": ["Band A - Cấp 1", "Band A - Cấp 2", "Band B - Cấp 3", "Band B - Cấp 4", "Band C - Cấp 5", "Band C - Cấp 6"]}};
@@ -67,9 +46,10 @@ fill(q(".kc"),Object.keys(T[n]||{}),"Khung / chứng chỉ");fill(q(".td"),[],"T
 if(e.target.matches(".kc"))fill(q(".td"),(T[n]||{})[q(".kc").value]||[],"Trình độ / điểm")});
 const V=[...document.querySelectorAll(".vt")];
 V.forEach(s=>s.addEventListener("change",()=>V.forEach(x=>[...x.options].forEach(o=>o.disabled=!!o.value&&V.some(y=>y!==x&&y.value===o.value)))));
-f.addEventListener("change",()=>{const k=f.nguyenVong.value==="Khác";f.khac.hidden=!k;f.khac.required=k});
+f.addEventListener("change",()=>{const k=f.nguyenVong.value==="Khác";f.khac.hidden=!k;f.khac.required=k;f.khac.disabled=!k});
 f.onsubmit=async e=>{e.preventDefault();msg.textContent="";
 const d=Object.fromEntries(new FormData(f));
+if(d.nguyenVong!=="Khác")d.khac="";
 d.viTri=[...document.querySelectorAll(".vt")].map((s,i)=>s.value?`${i+1}. ${s.value}`:"").filter(Boolean);
 if(!d.viTri.length){msg.textContent="Vui lòng chọn ít nhất một vị trí quan tâm.";return}
 if(d.denNgay<=d.tuNgay){msg.textContent="Ngày kết thúc phải sau ngày bắt đầu.";return}
@@ -77,7 +57,9 @@ d.ngoaiNgu=[...L.children].map(r=>[...r.querySelectorAll("select,input")].filter
 if(!SCRIPT_URL){msg.textContent="Hệ thống tiếp nhận chưa được kết nối. Thông tin chưa được gửi.";return}
 const b=f.querySelector(".send");b.disabled=true;msg.textContent="Đang gửi...";
 try{const r=await(await fetch(SCRIPT_URL,{method:"POST",body:JSON.stringify(d)})).json();
-if(!r.ok)throw 0;f.reset();f.khac.hidden=true;L.replaceChildren(blank.cloneNode(true));document.querySelectorAll(".vt option").forEach(o=>o.disabled=false);msg.textContent="Đăng ký thành công. Cảm ơn bạn đã quan tâm đến Cooler Master Vietnam."}
+if(r.ok!==true)throw new Error("Rejected");f.reset();f.khac.hidden=true;f.khac.required=false;f.khac.disabled=true;L.replaceChildren(blank.cloneNode(true));document.querySelectorAll(".vt option").forEach(o=>o.disabled=false);msg.textContent="Đăng ký thành công. Cảm ơn bạn đã quan tâm đến Công ty TNHH Sản xuất Cooler Master (Vietnam)."}
 catch(x){msg.textContent="Chưa xác nhận được việc gửi. Vui lòng thử lại sau."}
 b.disabled=false};
+if(SCRIPT_URL) f.querySelector(".send").disabled=false;
+else document.querySelector("#notice").hidden=false;
 </script></body></html>
